@@ -29,11 +29,7 @@ func TestGoldenMatchOK(t *testing.T) {
 	}
 
 	if string(got) != string(want) {
-		t.Fatalf("golden mismatch
---- GOT ---
-%s
---- WANT ---
-%s", got, want)
+		t.Fatalf("golden mismatch\n--- GOT ---\n%s\n--- WANT ---\n%s", got, want)
 	}
 }
 

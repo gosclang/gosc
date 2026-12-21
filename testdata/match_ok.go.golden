@@ -29,14 +29,14 @@ func (Skipped) isParseOutcome() {}
 //line match_ok.gsc:9
 func summarize(o ParseOutcome) string {
 	switch v := o.(type) {
-	//line match_ok.gsc:11
+//line match_ok.gsc:11
 	case Ok:
 		return "ok:" + v.Value
-	//line match_ok.gsc:12
+//line match_ok.gsc:12
 	case Err:
 		r := v
 		return "err:" + r.Reason
-	//line match_ok.gsc:13
+//line match_ok.gsc:13
 	case Skipped:
 		return "skip"
 	default:
