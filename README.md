@@ -3,11 +3,13 @@
 [![CI](https://github.com/gosclang/gosc/actions/workflows/ci.yml/badge.svg)](https://github.com/gosclang/gosc/actions/workflows/ci.yml)
 [![Go Version](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go&logoColor=white)](go.mod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![VS Code Extension](https://img.shields.io/badge/VS%20Code-gosclang-007ACC?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc)
 
 Source-to-source compiler and CLI for **gosclang**—an expressive, statically typed language that compiles to clean, idiomatic, `gofmt`-ready Go with zero runtime bloat.
 
 - **Website:** [gosclang.com](https://gosclang.com)
 - **Organization:** [github.com/gosclang](https://github.com/gosclang)
+- **VS Code Extension:** [BrandonHimpfen.vscode-gosc](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc)
 - **Status:** `v0.1.0-dev` (early vertical slice)
 
 ## Current Pipeline
@@ -110,6 +112,13 @@ go run ./cmd/gosc emit ./testdata
 go run ./cmd/gosc version
 ```
 
+### Editor Support
+
+Syntax highlighting, snippets (`enum`, `fn`, `match`, `record`), and language configuration for `.gsc` files are available on the Visual Studio Code Marketplace:
+
+- **Marketplace:** [BrandonHimpfen.vscode-gosc](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc)
+- **Source:** [github.com/gosclang/vscode-gosc](https://github.com/gosclang/vscode-gosc)
+
 ### Verification
 
 CI enforces the following checks on every push and pull request:
@@ -141,9 +150,9 @@ gofmt -d .
 
 ## Roadmap
 
-- **Now (`v0.1.0-dev`):** Closed sum types (`enum`), exhaustive `match` checks, `//line` directives, `gofmt`-clean emission, and golden-file tests.
+- **Now (`v0.1.0-dev`):** Closed sum types (`enum`), exhaustive `match` checks, `//line` directives, `gofmt`-clean emission, golden-file tests, and the VS Code extension ([`BrandonHimpfen.vscode-gosc`](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc)).
 - **Next:** Real `.gsc` lexer/parser, `Option`/`Result` with `?` propagation lowered to `(T, error)`, immutable records with `with`, and `go/packages` interop.
-- **Later:** Formal language specification (`gosclang/spec`) and VS Code extension (`gosclang/vscode-gosc`).
+- **Later:** Formal language specification (`gosclang/spec`) and CLI-backed diagnostics in `vscode-gosc`.
 
 ## Contributing
 
