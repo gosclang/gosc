@@ -1,0 +1,20 @@
+# Auto detect text files and normalize line endings to LF on commit
+* text=auto eol=lf
+
+# Go and gosclang source files
+*.go text eol=lf diff=go
+*.gsc text eol=lf
+go.mod text eol=lf
+go.sum text eol=lf
+
+# Golden fixtures (keep LF strictly to avoid Windows CRLF test diffs)
+*.golden text eol=lf
+
+# Docs and configs
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf
+.editorconfig text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

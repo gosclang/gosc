@@ -1,3 +1,22 @@
+# Emitted gosclang output
 *_gsc.go
-gosc.exe
+
+# Binaries & build artifacts
 gosc
+gosc.exe
+*.exe
+*.test
+dist/
+
+# Coverage & profiling
+coverage.out
+*.prof
+
+# Keep golden test fixtures tracked
+!testdata/*.go.golden
+
+# OS / Editor scratch files
+.DS_Store
+Thumbs.db
+*.swp
+*~

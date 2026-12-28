@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "gosc: The gosclang Source-to-Source Compiler"
+message: "If you use this software in your work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Himpfen"
+    given-names: "Brandon"
+repository-code: "https://github.com/gosclang/gosc"
+url: "https://gosclang.com"
+license: "MIT"
+version: "0.1.0-dev"
+date-released: "2026-12-21"
